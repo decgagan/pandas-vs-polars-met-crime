@@ -85,3 +85,6 @@ py -3.13 -m venv .venv
 .venv\Scripts\jupyter-lab notebooks/benchmark.ipynb
 ```
 
+## Licence
+
+Released under the [MIT Licence](LICENSE).
